@@ -67,4 +67,3 @@ export default tseslint.config([
   },
 ])
 ```
-# 04-react-query
